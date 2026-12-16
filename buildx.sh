@@ -1,9 +1,9 @@
 #!/bin/sh
 set -e
 
-oneVer="${1:-1.5.0}"
+oneVer="${1:-1.6.1}"
 twoVer="${2:-2.93}"
-withLatest="${3:-0}"
+withLatest="${3:-1}"
 dockerProject="ocserv"
 dockerBase="alpine:3.20"
 dockerName="${dockerProject}_buildx"
